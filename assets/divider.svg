@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="40" viewBox="0 0 1200 40" role="img" aria-label="divisor">
+<defs><linearGradient id="g" x1="0" x2="1"><stop offset="0" stop-color="#FDCBF2" stop-opacity="0"/><stop offset=".25" stop-color="#BA9BF8"/><stop offset=".5" stop-color="#0133FE"/><stop offset=".75" stop-color="#BA9BF8"/><stop offset="1" stop-color="#FDCBF2" stop-opacity="0"/></linearGradient>
+<path id="s" d="M0,-1 C0.08,-0.25 0.25,-0.08 1,0 C0.25,0.08 0.08,0.25 0,1 C-0.08,0.25 -0.25,0.08 -1,0 C-0.25,-0.08 -0.08,-0.25 0,-1Z"/>
+<style>.r{animation:r 6s linear infinite;transform-box:fill-box;transform-origin:center}@keyframes r{to{transform:rotate(360deg)}}</style></defs>
+<rect x="40" y="19" width="1120" height="2" rx="1" fill="url(#g)"/>
+<g class="r"><use href="#s" transform="translate(600 20) scale(16)" fill="#776EFE"/></g>
+<use href="#s" transform="translate(560 20) scale(7)" fill="#FDCBF2"/><use href="#s" transform="translate(640 20) scale(7)" fill="#FDCBF2"/>
+</svg>

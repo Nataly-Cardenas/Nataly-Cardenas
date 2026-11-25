@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400" role="img" aria-label="Proyecto estrella: Señal perdida, predicción de abandono de clientes Telco">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#00003C"/><stop offset="0.6" stop-color="#0601AB"/><stop offset="1" stop-color="#2044FA"/>
+    </linearGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#776EFE"/><stop offset="1" stop-color="#FDCBF2"/></linearGradient>
+    <clipPath id="c"><rect width="1200" height="400" rx="28"/></clipPath>
+    <path id="s" d="M0,-1 C0.08,-0.25 0.25,-0.08 1,0 C0.25,0.08 0.08,0.25 0,1 C-0.08,0.25 -0.25,0.08 -1,0 C-0.25,-0.08 -0.08,-0.25 0,-1Z"/>
+    <style>
+      .ui{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+      .sans{font-family:'Arial Black','Helvetica Neue','Segoe UI',Arial,sans-serif}
+      .script{font-family:'Snell Roundhand','Brush Script MT','Lucida Handwriting','Segoe Script',cursive;font-style:italic}
+      .grow{animation:grow 2.4s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:left}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .sig{animation:sig 1.8s ease-in-out infinite}
+      @keyframes sig{0%,100%{opacity:1}50%{opacity:.2}}
+      .tw{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes tw{50%{opacity:.3;transform:scale(.6) rotate(25deg)}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="400" fill="url(#bg)"/>
+    <use href="#s" transform="translate(1130 60) scale(90)" fill="#776EFE" opacity=".25"/>
+    <use class="tw" href="#s" transform="translate(560 60) scale(14)" fill="#FDCBF2"/>
+
+    <!-- label -->
+    <rect x="48" y="40" width="214" height="32" rx="16" fill="#FDCBF2"/>
+    <text x="155" y="61" text-anchor="middle" class="ui" font-size="13" font-weight="700" fill="#00003C" letter-spacing="2">✦ PROYECTO ESTRELLA</text>
+
+    <text x="48" y="128" class="sans" font-size="50" font-weight="900" fill="#FFFFFF">SEÑAL</text>
+    <text x="250" y="128" class="script" font-size="54" fill="#FDCBF2">perdida</text>
+    <!-- signal bars -->
+    <g transform="translate(470 92)">
+      <rect x="0" y="22" width="8" height="12" rx="2" fill="#FDCBF2"/>
+      <rect x="12" y="12" width="8" height="22" rx="2" fill="#FDCBF2"/>
+      <rect class="sig" x="24" y="2" width="8" height="32" rx="2" fill="#FDCBF2" opacity=".35"/>
+    </g>
+    <text x="48" y="164" class="ui" font-size="18" fill="#EADDEF">¿Qué clientes de una telco están a punto de irse, y por qué?</text>
+
+    <!-- stat tiles -->
+    <g class="ui">
+      <g transform="translate(48 196)">
+        <rect width="120" height="84" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/>
+        <text x="60" y="44" text-anchor="middle" font-size="28" font-weight="800" fill="#FFFFFF">7,043</text>
+        <text x="60" y="68" text-anchor="middle" font-size="13" fill="#BA9BF8">clientes</text>
+      </g>
+      <g transform="translate(182 196)">
+        <rect width="120" height="84" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/>
+        <text x="60" y="44" text-anchor="middle" font-size="28" font-weight="800" fill="#FFFFFF">12</text>
+        <text x="60" y="68" text-anchor="middle" font-size="13" fill="#BA9BF8">modelos finales</text>
+      </g>
+      <g transform="translate(316 196)">
+        <rect width="120" height="84" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/>
+        <text x="60" y="44" text-anchor="middle" font-size="28" font-weight="800" fill="#FFFFFF">223</text>
+        <text x="60" y="68" text-anchor="middle" font-size="13" fill="#BA9BF8">contrastes (Holm)</text>
+      </g>
+      <g transform="translate(450 196)">
+        <rect width="120" height="84" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/>
+        <text x="60" y="44" text-anchor="middle" font-size="28" font-weight="800" fill="#FFFFFF">26.5%</text>
+        <text x="60" y="68" text-anchor="middle" font-size="13" fill="#BA9BF8">abandonó</text>
+      </g>
+    </g>
+    <g class="ui" font-size="14" fill="#EADDEF">
+      <text x="48" y="320">Python · R · scikit-learn · SHAP · Dash · Shiny · Jupyter Book · Bookdown</text>
+      <text x="48" y="348" fill="#BA9BF8">Con Laura S. Rivera Figueredo · Universidad del Norte · DOI en Zenodo</text>
+    </g>
+
+    <!-- chart panel -->
+    <g transform="translate(660 40)">
+      <rect width="492" height="320" rx="22" fill="#FFFFFF" fill-opacity=".07" stroke="#BA9BF8" stroke-opacity=".4"/>
+      <text x="28" y="42" class="ui" font-size="15" font-weight="700" fill="#FFFFFF">Mi modelo propio vs. el mejor benchmark</text>
+      <text x="28" y="64" class="ui" font-size="12" fill="#BA9BF8">log-loss en prueba (menor es mejor)</text>
+
+      <text x="28" y="112" class="ui" font-size="14" font-weight="700" fill="#FDCBF2">✦ RegionalMAPEM</text>
+      <rect class="grow" x="28" y="122" width="380" height="26" rx="13" fill="url(#bar)"/>
+      <text x="418" y="141" class="ui" font-size="14" font-weight="700" fill="#FFFFFF">0.41127</text>
+
+      <text x="28" y="186" class="ui" font-size="14" fill="#EADDEF">Regresión logística con splines</text>
+      <rect class="grow" style="animation-delay:.3s" x="28" y="196" width="380.03" height="26" rx="13" fill="#776EFE" fill-opacity=".6"/>
+      <text x="418" y="215" class="ui" font-size="14" fill="#EADDEF">0.41130</text>
+
+      <rect x="28" y="248" width="436" height="48" rx="14" fill="#00003C" fill-opacity=".6"/>
+      <text x="246" y="270" text-anchor="middle" class="ui" font-size="14" font-weight="700" fill="#FDCBF2">Empate técnico con el mejor modelo de referencia</text>
+      <text x="246" y="288" text-anchor="middle" class="ui" font-size="12" fill="#BA9BF8">ninguna prueba encuentra diferencia tras la corrección de Holm</text>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="170" viewBox="0 0 1200 170" role="img" aria-label="Gracias por pasar">
+<defs><linearGradient id="w" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2044FA"/><stop offset="1" stop-color="#00003C"/></linearGradient>
+<linearGradient id="w2" x1="0" x2="1"><stop offset="0" stop-color="#BA9BF8"/><stop offset="1" stop-color="#FDCBF2"/></linearGradient>
+<path id="s" d="M0,-1 C0.08,-0.25 0.25,-0.08 1,0 C0.25,0.08 0.08,0.25 0,1 C-0.08,0.25 -0.25,0.08 -1,0 C-0.25,-0.08 -0.08,-0.25 0,-1Z"/>
+<clipPath id="c"><rect width="1200" height="170" rx="28"/></clipPath>
+<style>.m{animation:m 8s ease-in-out infinite alternate}@keyframes m{from{transform:translateX(-30px)}to{transform:translateX(30px)}}
+.t{animation:t 2.4s ease-in-out infinite;transform-box:fill-box;transform-origin:center}@keyframes t{50%{opacity:.3;transform:scale(.6)}}
+.f{font-family:'Snell Roundhand','Brush Script MT','Lucida Handwriting','Segoe Script',cursive;font-style:italic}.u{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}</style></defs>
+<g clip-path="url(#c)">
+<g class="m"><path d="M-40,60 C150,20 300,90 500,55 C700,20 850,85 1050,50 C1150,35 1200,45 1260,40 V170 H-40Z" fill="url(#w2)" opacity=".6"/></g>
+<path d="M0,85 C200,55 380,110 600,80 C820,50 1000,105 1200,75 V170 H0Z" fill="url(#w)"/>
+<text x="600" y="132" text-anchor="middle" class="f" font-size="40" fill="#FDCBF2">gracias por pasar</text>
+<text x="600" y="156" text-anchor="middle" class="u" font-size="12" letter-spacing="3" fill="#EADDEF">HECHO CON DATOS, CAFÉ Y MUCHO ✦ — NÁTALY.DATA</text>
+<use class="t" href="#s" transform="translate(410 118) scale(12)" fill="#FDCBF2"/><use class="t" style="animation-delay:1s" href="#s" transform="translate(790 118) scale(12)" fill="#FDCBF2"/>
+<use class="t" style="animation-delay:.5s" href="#s" transform="translate(120 130) scale(7)" fill="#FFFFFF"/><use class="t" style="animation-delay:1.5s" href="#s" transform="translate(1080 125) scale(8)" fill="#FFFFFF"/>
+</g></svg>
