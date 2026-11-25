@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=776EFE&center=true&vCenter=true&width=720&lines=del+EDA+al+modelo+%E2%9C%A6;del+modelo+al+dashboard+%F0%9F%93%8A;del+dashboard+al+libro+%F0%9F%93%9A;y+todo+con+brillo+%E2%9C%A8" alt="del EDA al modelo, del modelo al dashboard, del dashboard al libro"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=600&size=22&duration=3200&pause=900&color=776EFE&center=true&vCenter=true&width=720&lines=Data+Science+%C2%B7+Data+Viz+%C2%B7+ML+%C2%B7+IA+%E2%9C%A6;Transformo+datos+en+soluciones+reales+%F0%9F%93%8A;Cada+discrepancia+es+una+oportunidad+%F0%9F%94%8E;Siempre+aprendiendo+algo+nuevo+%F0%9F%92%9C" alt="Data Science · Data Viz · ML · IA — transformo datos en soluciones reales"/>
 </p>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
@@ -23,12 +23,38 @@
 <summary>🇬🇧 <b>English version</b></summary>
 <br/>
 
-Hi! I'm **Nátaly**, a Data Science student at Universidad del Norte (Barranquilla, Colombia). I like taking a project end to end: from EDA to the model, from the model to a dashboard, and from there to a book where anyone can understand what the data is saying. I work in both **Python** and **R**, and I care as much about how results are communicated as about the results themselves.
+Hi! I'm **Nátaly**, a Data Science student at Universidad del Norte (Barranquilla, Colombia), focused on **data visualization, machine learning and AI**. I'm passionate about turning data into strategic, real-world solutions. I combine an analytical mindset with a results-oriented approach, and I see every data discrepancy as an opportunity to deliver something better.
+
+**What drives me:** ambition and excellence in every delivery, a proactive problem-solving mindset, and the curiosity to keep learning new tools across the data ecosystem.
 </details>
+
+## ✦ Lo que me mueve
+
+<table>
+<tr>
+<td width="33%" valign="top" align="center">
+<h3>🚀</h3>
+<b>Ambición y excelencia</b><br/>
+<sub>Busco mejorar en cada proyecto y entregar trabajo del que me sienta orgullosa.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>💡</h3>
+<b>Proactividad</b><br/>
+<sub>Me gusta adelantarme a los problemas y resolverlos con soluciones eficientes.</sub>
+</td>
+<td width="33%" valign="top" align="center">
+<h3>🔭</h3>
+<b>Aprendizaje continuo</b><br/>
+<sub>La curiosidad me lleva a probar nuevas herramientas y frameworks del mundo de los datos.</sub>
+</td>
+</tr>
+</table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
 
 ## 🚀 Proyectos
+
+<sub>Aquí pongo en práctica lo que más disfruto: <b>análisis exploratorio</b>, <b>modelado predictivo</b> y <b>visualización de datos</b>.</sub>
 
 <a href="https://nataly-cardenas.github.io/Telco_Churn_JBook/">
   <img src="./assets/telco.svg" width="100%" alt="Proyecto estrella: Señal perdida — Telco Customer Churn"/>
@@ -130,6 +156,19 @@ Porque fuera de los datos también construyo: una tienda con catálogo administr
 </p>
 <p align="center">
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Nataly-Cardenas&bg_color=00003C&color=FDCBF2&line=776EFE&point=FDCBF2&area=true&area_color=2044FA&hide_border=true&radius=18" alt="actividad"/>
+</p>
+
+<p align="center"><img src="./assets/divider.svg" width="100%"/></p>
+
+## 🤝 Conectemos
+
+<p align="center">
+  Estoy abierta a conectar con profesionales de la industria, a colaborar en <b>proyectos retadores de ciencia de datos</b><br/>
+  y a explorar oportunidades en <b>analítica de datos</b> y <b>machine learning</b>. ✦
+</p>
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/n%C3%A1taly-c%C3%A1rdenas-iz%C3%A1quita"><img src="https://img.shields.io/badge/Hablemos%20en%20LinkedIn-0133FE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
 </p>
 
 <p align="center">
