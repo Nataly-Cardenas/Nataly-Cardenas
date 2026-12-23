@@ -111,6 +111,19 @@ Because I also build outside of data: a store with a manageable catalog, a cart,
 [✦ View repo](https://github.com/Nataly-Cardenas/dosha-bags-web)
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📉 Corporate bankruptcy prediction
+Logistic regression on 6,819 Taiwanese companies and 95 financial ratios, with highly imbalanced classes (only 3.23% went bankrupt) and a threshold tuned to **avoid missing companies at risk**. With Laura Rivera.
+
+**AUC 0.948** · **recall 0.909** (40 of 44 bankruptcies detected)
+
+`Python` `scikit-learn` `Jupyter Book`
+
+[✦ Read the book](https://nataly-cardenas.github.io/bankruptcy-prediction-ml/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml)
+</td>
+</tr>
 </table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>

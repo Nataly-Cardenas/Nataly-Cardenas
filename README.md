@@ -109,6 +109,19 @@ Porque fuera de los datos también construyo: una tienda con catálogo administr
 [✦ Ver repo](https://github.com/Nataly-Cardenas/dosha-bags-web)
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📉 Predicción de bancarrota empresarial
+Regresión logística sobre 6.819 empresas de Taiwán y 95 ratios financieros, con clases muy desbalanceadas (solo el 3,23 % quebró) y un umbral ajustado para **no pasar por alto a las empresas en riesgo**. Con Laura Rivera.
+
+**AUC 0.948** · **recall 0.909** (40 de 44 quiebras detectadas)
+
+`Python` `scikit-learn` `Jupyter Book`
+
+[✦ Leer el libro](https://nataly-cardenas.github.io/bankruptcy-prediction-ml/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml)
+</td>
+</tr>
 </table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
