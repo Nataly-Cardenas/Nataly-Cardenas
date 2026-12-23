@@ -160,7 +160,7 @@ Which loans end in default: exploration of **1.35 million Lending Club loans** a
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 💎 Gems Seeker
 2D adventure for children where the inventory is a **binary search tree** written from scratch: collecting gems, opening chests and crossing the portal are tree operations. With Katherin Barrera, Valeria Florez and Laura Rivera.
@@ -168,6 +168,15 @@ Which loans end in default: exploration of **1.35 million Lending Club loans** a
 `Python` `Pygame` `BST`
 
 [✦ See the game](https://github.com/Nataly-Cardenas/gems-seeker-game)
+</td>
+<td width="50%" valign="top">
+
+### 📊 Bankruptcy dashboard
+Interactive dashboard to explore 6,819 companies and 95 financial ratios: distributions, comparisons, correlations and PCA, with automatic interpretation. With Laura Rivera.
+
+`Python` `Dash` `Plotly`
+
+[✦ Open dashboard](https://dashboardvisualitation.vercel.app) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash)
 </td>
 </tr>
 </table>
@@ -374,7 +383,7 @@ Qué préstamos terminan en impago: exploración de **1,35 millones de créditos
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 💎 Gems Seeker
 Aventura 2D para niños y niñas en la que el inventario es un **árbol binario de búsqueda** programado desde cero: recoger gemas, abrir cofres o cruzar el portal son operaciones del árbol. Con Katherin Barrera, Valeria Florez y Laura Rivera.
@@ -382,6 +391,15 @@ Aventura 2D para niños y niñas en la que el inventario es un **árbol binario 
 `Python` `Pygame` `BST`
 
 [✦ Ver el juego](https://github.com/Nataly-Cardenas/gems-seeker-game)
+</td>
+<td width="50%" valign="top">
+
+### 📊 Dashboard de bancarrota
+Dashboard interactivo para explorar 6.819 empresas y 95 ratios financieros: distribuciones, comparaciones, correlaciones y PCA, con interpretación automática. Con Laura Rivera.
+
+`Python` `Dash` `Plotly`
+
+[✦ Abrir dashboard](https://dashboardvisualitation.vercel.app) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash)
 </td>
 </tr>
 </table>
