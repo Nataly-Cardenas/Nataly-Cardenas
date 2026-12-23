@@ -134,7 +134,7 @@ Qué distingue a las empresas que quiebran: análisis univariado, bivariado y mu
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📘 Señales de quiebra · EDA en R
 La edición en R del análisis de bancarrota: un libro en Bookdown con gráficas en SVG, pruebas estadísticas y su propia división de los datos. Con Laura Rivera.
@@ -144,6 +144,15 @@ La edición en R del análisis de bancarrota: un libro en Bookdown con gráficas
 `R` `Bookdown` `tidyverse` `ggplot2`
 
 [✦ Leer el libro](https://nataly-cardenas.github.io/bankruptcy-eda-r/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-r)
+</td>
+<td width="50%" valign="top">
+
+### 💳 Riesgo crediticio con PySpark
+Qué préstamos terminan en impago: exploración de **1,35 millones de créditos** de Lending Club y Random Forest planteado en scikit-learn y PySpark, con LIME para explicar predicciones. Con Laura Rivera.
+
+`Python` `PySpark` `scikit-learn` `LIME`
+
+[✦ Ver notebook](https://nbviewer.org/github/Nataly-Cardenas/credit-risk-pyspark-lime/blob/main/Tarea_1_ML.ipynb) · [repo](https://github.com/Nataly-Cardenas/credit-risk-pyspark-lime)
 </td>
 </tr>
 </table>

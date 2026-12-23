@@ -136,7 +136,7 @@ What sets bankrupt companies apart: univariate, bivariate and multivariate analy
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📘 Warning signs of bankruptcy · EDA in R
 The R edition of the bankruptcy analysis: a Bookdown book with SVG charts, statistical tests and its own data split. With Laura Rivera.
@@ -146,6 +146,15 @@ The R edition of the bankruptcy analysis: a Bookdown book with SVG charts, stati
 `R` `Bookdown` `tidyverse` `ggplot2`
 
 [✦ Read the book](https://nataly-cardenas.github.io/bankruptcy-eda-r/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-r)
+</td>
+<td width="50%" valign="top">
+
+### 💳 Credit risk with PySpark
+Which loans end in default: exploration of **1.35 million Lending Club loans** and a Random Forest set up in both scikit-learn and PySpark, with LIME to explain predictions. With Laura Rivera.
+
+`Python` `PySpark` `scikit-learn` `LIME`
+
+[✦ View notebook](https://nbviewer.org/github/Nataly-Cardenas/credit-risk-pyspark-lime/blob/main/Tarea_1_ML.ipynb) · [repo](https://github.com/Nataly-Cardenas/credit-risk-pyspark-lime)
 </td>
 </tr>
 </table>

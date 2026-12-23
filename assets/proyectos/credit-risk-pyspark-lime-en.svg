@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="340" viewBox="0 0 1200 340" role="img" aria-label="Credit risk with PySpark, scikit-learn and LIME: 1.35 million Lending Club loans">
+  <title>Credit risk with PySpark, scikit-learn and LIME: 1.35 million Lending Club loans</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#00003C"/><stop offset=".6" stop-color="#0601AB"/><stop offset="1" stop-color="#2044FA"/></linearGradient>
+    <linearGradient id="bar" x1="0" x2="1"><stop offset="0" stop-color="#776EFE"/><stop offset="1" stop-color="#FDCBF2"/></linearGradient>
+    <clipPath id="c"><rect width="1200" height="340" rx="28"/></clipPath>
+    <path id="s" d="M0,-1 C0.08,-0.25 0.25,-0.08 1,0 C0.25,0.08 0.08,0.25 0,1 C-0.08,0.25 -0.25,0.08 -1,0 C-0.25,-0.08 -0.08,-0.25 0,-1Z"/>
+    <style>
+      .ui{font-family:'Segoe UI','Helvetica Neue',Arial,sans-serif}
+      .sans{font-family:'Arial Black','Helvetica Neue','Segoe UI',Arial,sans-serif;font-weight:900}
+      .script{font-family:'Snell Roundhand','Brush Script MT','Lucida Handwriting','Segoe Script',cursive;font-style:italic;font-weight:400}
+      .grow{animation:grow 1.6s cubic-bezier(.2,.8,.2,1) both;transform-box:fill-box;transform-origin:left}
+      @keyframes grow{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+      .tw{animation:tw 2.6s ease-in-out infinite;transform-box:fill-box;transform-origin:center}
+      @keyframes tw{50%{opacity:.3;transform:scale(.6) rotate(25deg)}}
+      @media (prefers-reduced-motion:reduce){.grow,.tw{animation:none}}
+    </style>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="340" fill="url(#bg)"/>
+    <use href="#s" transform="translate(1130 50) scale(90)" fill="#776EFE" opacity=".25"/>
+    <use class="tw" href="#s" transform="translate(604 52) scale(13)" fill="#FDCBF2"/>
+    <use class="tw" style="animation-delay:1s" href="#s" transform="translate(576 74) scale(6)" fill="#FFFFFF"/>
+    <rect x="48" y="36" width="291" height="32" rx="16" fill="#FDCBF2"/>
+    <text x="193.5" y="57" text-anchor="middle" class="ui" font-size="13" font-weight="700" fill="#00003C" letter-spacing="1.6">✦ CLASSIFICATION · BIG DATA</text>
+    <text x="48" y="124" fill="#FFFFFF"><tspan class="sans" font-size="46">CREDIT</tspan><tspan class="script" font-size="52" fill="#FDCBF2" dx="14">risk</tspan></text>
+    <text x="48" y="160" class="ui" font-size="18" fill="#EADDEF">Which loans end in default?</text>
+    <g class="ui" transform="translate(48 184)"><rect width="122" height="78" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/><text x="61" y="40" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">1.35 M</text><text x="61" y="62" text-anchor="middle" font-size="13" fill="#D3C0FB">loans</text></g>
+    <g class="ui" transform="translate(182 184)"><rect width="122" height="78" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/><text x="61" y="40" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">19.96%</text><text x="61" y="62" text-anchor="middle" font-size="13" fill="#D3C0FB">defaulted</text></g>
+    <g class="ui" transform="translate(316 184)"><rect width="122" height="78" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/><text x="61" y="40" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">9</text><text x="61" y="62" text-anchor="middle" font-size="13" fill="#D3C0FB">predictors</text></g>
+    <g class="ui" transform="translate(450 184)"><rect width="122" height="78" rx="16" fill="#FFFFFF" fill-opacity=".08" stroke="#BA9BF8" stroke-opacity=".5"/><text x="61" y="40" text-anchor="middle" font-size="26" font-weight="800" fill="#FFFFFF">2</text><text x="61" y="62" text-anchor="middle" font-size="13" fill="#D3C0FB">frameworks</text></g>
+    <text x="48" y="302" class="ui" font-size="14" fill="#EADDEF">PySpark · scikit-learn · LIME · With Laura Rivera</text>
+    <g class="ui" transform="translate(660 36)">
+      <rect width="492" height="268" rx="22" fill="#00003C" fill-opacity=".35" stroke="#BA9BF8" stroke-opacity=".4"/>
+      <text x="28" y="38" font-size="15" font-weight="700" fill="#FFFFFF">Default rate by loan purpose</text>
+      <text x="28" y="59" font-size="12.5" fill="#D3C0FB">overall average: 19.96%</text>
+      <text x="28" y="89.0" font-size="14" fill="#EADDEF">Small business</text><rect class="grow" style="animation-delay:0.00s" x="178" y="74.0" width="224.0" height="20.0" rx="10.0" fill="url(#bar)"/><text x="412.0" y="89.0" font-size="14" font-weight="700" fill="#FFFFFF">29.7%</text>
+      <text x="28" y="127.4" font-size="14" fill="#EADDEF">Renewable energy</text><rect class="grow" style="animation-delay:0.12s" x="178" y="112.4" width="178.6" height="20.0" rx="10.0" fill="#776EFE"/><text x="366.6" y="127.4" font-size="14" font-weight="700" fill="#FFFFFF">23.7%</text>
+      <text x="28" y="165.8" font-size="14" fill="#EADDEF">Moving</text><rect class="grow" style="animation-delay:0.24s" x="178" y="150.8" width="176.0" height="20.0" rx="10.0" fill="#776EFE"/><text x="364.0" y="165.8" font-size="14" font-weight="700" fill="#FFFFFF">23.4%</text>
+      <text x="28" y="204.2" font-size="14" fill="#EADDEF">Debt consolidation</text><rect class="grow" style="animation-delay:0.36s" x="178" y="189.2" width="159.5" height="20.0" rx="10.0" fill="#776EFE"/><text x="347.5" y="204.2" font-size="14" font-weight="700" fill="#FFFFFF">21.2%</text>
+      <text x="28" y="242.6" font-size="14" fill="#EADDEF">Home improvement</text><rect class="grow" style="animation-delay:0.48s" x="178" y="227.6" width="133.6" height="20.0" rx="10.0" fill="#776EFE"/><text x="321.6" y="242.6" font-size="14" font-weight="700" fill="#FFFFFF">17.7%</text>
+    </g>
+  </g>
+</svg>
