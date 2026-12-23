@@ -1,5 +1,7 @@
 <!-- ✦ nátaly.data — paleta: #EADDEF #FDCBF2 #BA9BF8 #A087FD #776EFE #2044FA #0034FE #0133FE #0601AB #00003C -->
 
+<p align="center"><b>Español</b> · <a href="README.en.md">English</a></p>
+
 <p align="center">
   <img src="./assets/banner.svg" width="100%" alt="Nátaly Cárdenas — Data Science · Data Viz · ML · AI"/>
 </p>
@@ -19,15 +21,6 @@
 <p align="center">
   <img src="./assets/meet.svg" width="100%" alt="Meet the data scientist — Nátaly Cárdenas"/>
 </p>
-
-<details>
-<summary>🇬🇧 <b>English version</b></summary>
-<br/>
-
-Hi! I'm **Nátaly**, a Data Science student at Universidad del Norte (Barranquilla, Colombia), focused on **data visualization, machine learning and AI**. I'm passionate about turning data into strategic, real-world solutions. I combine an analytical mindset with a results-oriented approach, and I see every data discrepancy as an opportunity to deliver something better.
-
-**What drives me:** ambition and excellence in every delivery, a proactive problem-solving mindset, and the curiosity to keep learning new tools across the data ecosystem.
-</details>
 
 ## ✦ Lo que me mueve
 
