@@ -6,6 +6,7 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/n%C3%A1taly-c%C3%A1rdenas-iz%C3%A1quita"><img src="https://img.shields.io/badge/LinkedIn-0133FE?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://nataly-cardenas.github.io/Portafolio_Web/"><img src="https://img.shields.io/badge/Portafolio-776EFE?style=for-the-badge&logo=githubpages&logoColor=white" alt="Portafolio web"/></a>
   <img src="https://komarev.com/ghpvc/?username=Nataly-Cardenas&label=visitas&color=A087FD&style=for-the-badge" alt="visitas"/>
 </p>
 
