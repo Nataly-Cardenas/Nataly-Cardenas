@@ -157,6 +157,17 @@ Which loans end in default: exploration of **1.35 million Lending Club loans** a
 [✦ View notebook](https://nbviewer.org/github/Nataly-Cardenas/credit-risk-pyspark-lime/blob/main/Tarea_1_ML.ipynb) · [repo](https://github.com/Nataly-Cardenas/credit-risk-pyspark-lime)
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💎 Gems Seeker
+2D adventure for children where the inventory is a **binary search tree** written from scratch: collecting gems, opening chests and crossing the portal are tree operations. With Katherin Barrera, Valeria Florez and Laura Rivera.
+
+`Python` `Pygame` `BST`
+
+[✦ See the game](https://github.com/Nataly-Cardenas/gems-seeker-game)
+</td>
+</tr>
 </table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>

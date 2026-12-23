@@ -155,6 +155,17 @@ Qué préstamos terminan en impago: exploración de **1,35 millones de créditos
 [✦ Ver notebook](https://nbviewer.org/github/Nataly-Cardenas/credit-risk-pyspark-lime/blob/main/Tarea_1_ML.ipynb) · [repo](https://github.com/Nataly-Cardenas/credit-risk-pyspark-lime)
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 💎 Gems Seeker
+Aventura 2D para niños y niñas en la que el inventario es un **árbol binario de búsqueda** programado desde cero: recoger gemas, abrir cofres o cruzar el portal son operaciones del árbol. Con Katherin Barrera, Valeria Florez y Laura Rivera.
+
+`Python` `Pygame` `BST`
+
+[✦ Ver el juego](https://github.com/Nataly-Cardenas/gems-seeker-game)
+</td>
+</tr>
 </table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
