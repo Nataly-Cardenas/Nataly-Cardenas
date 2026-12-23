@@ -110,7 +110,7 @@ Porque fuera de los datos también construyo: una tienda con catálogo administr
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📉 Predicción de bancarrota empresarial
 Regresión logística sobre 6.819 empresas de Taiwán y 95 ratios financieros, con clases muy desbalanceadas (solo el 3,23 % quebró) y un umbral ajustado para **no pasar por alto a las empresas en riesgo**. Con Laura Rivera.
@@ -120,6 +120,17 @@ Regresión logística sobre 6.819 empresas de Taiwán y 95 ratios financieros, c
 `Python` `scikit-learn` `Jupyter Book`
 
 [✦ Leer el libro](https://nataly-cardenas.github.io/bankruptcy-prediction-ml/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml)
+</td>
+<td width="50%" valign="top">
+
+### 🔎 Señales de quiebra · EDA en Python
+Qué distingue a las empresas que quiebran: análisis univariado, bivariado y multivariado de 95 ratios financieros, con pruebas de **Mann-Whitney** y corrección de **Holm**. Con Laura Rivera.
+
+**81 de 93 ratios** difieren entre empresas quebradas y solventes
+
+`Python` `pandas` `SciPy` `Jupyter Book`
+
+[✦ Leer el libro](https://nataly-cardenas.github.io/bankruptcy-eda-python/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-python)
 </td>
 </tr>
 </table>

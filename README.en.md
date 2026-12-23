@@ -112,7 +112,7 @@ Because I also build outside of data: a store with a manageable catalog, a cart,
 </td>
 </tr>
 <tr>
-<td colspan="2" valign="top">
+<td width="50%" valign="top">
 
 ### 📉 Corporate bankruptcy prediction
 Logistic regression on 6,819 Taiwanese companies and 95 financial ratios, with highly imbalanced classes (only 3.23% went bankrupt) and a threshold tuned to **avoid missing companies at risk**. With Laura Rivera.
@@ -122,6 +122,17 @@ Logistic regression on 6,819 Taiwanese companies and 95 financial ratios, with h
 `Python` `scikit-learn` `Jupyter Book`
 
 [✦ Read the book](https://nataly-cardenas.github.io/bankruptcy-prediction-ml/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-prediction-ml)
+</td>
+<td width="50%" valign="top">
+
+### 🔎 Warning signs of bankruptcy · EDA in Python
+What sets bankrupt companies apart: univariate, bivariate and multivariate analysis of 95 financial ratios, with **Mann-Whitney** tests and **Holm** correction. With Laura Rivera.
+
+**81 of 93 ratios** differ between bankrupt and solvent companies
+
+`Python` `pandas` `SciPy` `Jupyter Book`
+
+[✦ Read the book](https://nataly-cardenas.github.io/bankruptcy-eda-python/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-python)
 </td>
 </tr>
 </table>
