@@ -135,6 +135,19 @@ What sets bankrupt companies apart: univariate, bivariate and multivariate analy
 [✦ Read the book](https://nataly-cardenas.github.io/bankruptcy-eda-python/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-python)
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📘 Warning signs of bankruptcy · EDA in R
+The R edition of the bankruptcy analysis: a Bookdown book with SVG charts, statistical tests and its own data split. With Laura Rivera.
+
+**84 of 93 ratios** differ between bankrupt and solvent companies
+
+`R` `Bookdown` `tidyverse` `ggplot2`
+
+[✦ Read the book](https://nataly-cardenas.github.io/bankruptcy-eda-r/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-r)
+</td>
+</tr>
 </table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>

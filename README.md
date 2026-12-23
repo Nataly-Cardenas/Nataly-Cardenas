@@ -133,6 +133,19 @@ Qué distingue a las empresas que quiebran: análisis univariado, bivariado y mu
 [✦ Leer el libro](https://nataly-cardenas.github.io/bankruptcy-eda-python/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-python)
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 📘 Señales de quiebra · EDA en R
+La edición en R del análisis de bancarrota: un libro en Bookdown con gráficas en SVG, pruebas estadísticas y su propia división de los datos. Con Laura Rivera.
+
+**84 de 93 ratios** difieren entre empresas quebradas y solventes
+
+`R` `Bookdown` `tidyverse` `ggplot2`
+
+[✦ Leer el libro](https://nataly-cardenas.github.io/bankruptcy-eda-r/) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-eda-r)
+</td>
+</tr>
 </table>
 
 <p align="center"><img src="./assets/divider.svg" width="100%"/></p>
