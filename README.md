@@ -176,7 +176,7 @@ Interactive dashboard to explore 6,819 companies and 95 financial ratios: distri
 
 `Python` `Dash` `Plotly`
 
-[✦ Open dashboard](https://dashboardvisualitation.vercel.app) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash)
+[✦ See the dashboard](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash)
 </td>
 </tr>
 </table>
@@ -399,7 +399,7 @@ Dashboard interactivo para explorar 6.819 empresas y 95 ratios financieros: dist
 
 `Python` `Dash` `Plotly`
 
-[✦ Abrir dashboard](https://dashboardvisualitation.vercel.app) · [repo](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash)
+[✦ Ver el dashboard](https://github.com/Nataly-Cardenas/bankruptcy-dashboard-dash)
 </td>
 </tr>
 </table>
